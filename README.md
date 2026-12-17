@@ -22,6 +22,7 @@
 <div align="justify">
   <h3>Hey there! I’m Yago</h3>
   I'm Yago, an Information Systems student at UFPI. I love Android development with Jetpack Compose, Material You and giving personality to interfaces.
+  <br clear="left">
   <br><br>
   
   <hr style="border: 1px solid #333; margin-top: 10px; margin-bottom: 10px;">
